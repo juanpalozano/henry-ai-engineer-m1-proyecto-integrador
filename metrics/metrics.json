@@ -1,0 +1,65 @@
+[
+  {
+    "timestamp": "2026-06-22T23:17:56.309368+00:00",
+    "provider": "openai",
+    "tokens_prompt": 904,
+    "tokens_completion": 125,
+    "total_tokens": 1029,
+    "latency_ms": 3785,
+    "estimated_cost_usd": 0.0002106
+  },
+  {
+    "timestamp": "2026-06-22T23:22:38.552134+00:00",
+    "provider": "openai",
+    "tokens_prompt": 911,
+    "tokens_completion": 148,
+    "total_tokens": 1059,
+    "latency_ms": 3304,
+    "estimated_cost_usd": 0.00022545
+  },
+  {
+    "timestamp": "2026-06-22T23:22:52.442080+00:00",
+    "provider": "openai",
+    "tokens_prompt": 909,
+    "tokens_completion": 172,
+    "total_tokens": 1081,
+    "latency_ms": 3221,
+    "estimated_cost_usd": 0.00023955
+  },
+  {
+    "timestamp": "2026-06-22T23:23:03.563222+00:00",
+    "provider": "openai",
+    "tokens_prompt": 911,
+    "tokens_completion": 137,
+    "total_tokens": 1048,
+    "latency_ms": 2898,
+    "estimated_cost_usd": 0.00021885
+  },
+  {
+    "timestamp": "2026-06-22T23:34:02.602818+00:00",
+    "provider": "ollama",
+    "tokens_prompt": 980,
+    "tokens_completion": 189,
+    "total_tokens": 1169,
+    "latency_ms": 19963,
+    "estimated_cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-06-22T23:34:42.903541+00:00",
+    "provider": "ollama",
+    "tokens_prompt": 975,
+    "tokens_completion": 159,
+    "total_tokens": 1134,
+    "latency_ms": 20549,
+    "estimated_cost_usd": 0.0
+  },
+  {
+    "timestamp": "2026-06-22T23:35:43.064663+00:00",
+    "provider": "ollama",
+    "tokens_prompt": 977,
+    "tokens_completion": 161,
+    "total_tokens": 1138,
+    "latency_ms": 16531,
+    "estimated_cost_usd": 0.0
+  }
+]

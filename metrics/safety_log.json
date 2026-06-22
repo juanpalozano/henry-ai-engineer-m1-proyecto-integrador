@@ -1,0 +1,62 @@
+[
+  {
+    "ts": "2026-06-22T23:11:17.380174Z",
+    "input_hash": "96f90e582d005a67",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:17:52.392640Z",
+    "input_hash": "96f90e582d005a67",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:22:35.120914+00:00",
+    "input_hash": "cd8fcb5b240fcf05",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:22:49.095504+00:00",
+    "input_hash": "656dfac93447473e",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:23:00.536970+00:00",
+    "input_hash": "91421ad328be26c0",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:31:59.862474+00:00",
+    "input_hash": "cd8fcb5b240fcf05",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:33:42.468686+00:00",
+    "input_hash": "cd8fcb5b240fcf05",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:34:22.193102+00:00",
+    "input_hash": "656dfac93447473e",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:34:55.709465+00:00",
+    "input_hash": "91421ad328be26c0",
+    "action": "allow",
+    "reasons": []
+  },
+  {
+    "ts": "2026-06-22T23:35:26.379689+00:00",
+    "input_hash": "91421ad328be26c0",
+    "action": "allow",
+    "reasons": []
+  }
+]
